@@ -1,0 +1,67 @@
+{
+  "settings": {
+    "enabled": true,
+    "defaultVolume": 20,
+    "loop": true,
+    "updatedAt": "2026-12-19T19:54:30.000Z"
+  },
+  "tracks": [
+    {
+      "id": "track-yt-humro-umar-01",
+      "title": "Humro Umar Lag Jaye",
+      "artist": "Pawan Singh & Garima Parihar",
+      "mood": "Featured YouTube Wedding Song",
+      "url": "https://www.youtube.com/watch?v=o1Pn5ChX3Eo",
+      "sourceType": "youtube",
+      "youtubeId": "o1Pn5ChX3Eo",
+      "durationSec": 0,
+      "enabled": true,
+      "isDefault": true,
+      "isLocalUpload": false,
+      "order": 0,
+      "createdAt": "2026-12-19T19:54:30.000Z"
+    },
+    {
+      "id": "track-raag-yaman-01",
+      "title": "Raag Yaman – Piano & Bansuri",
+      "artist": "JAL EVENTS Original",
+      "mood": "Soft Piano, Flute & Light Tabla",
+      "url": "/assets/music/raag-yaman-piano-flute.mp3",
+      "sourceType": "audio",
+      "durationSec": 33,
+      "enabled": true,
+      "isDefault": true,
+      "isLocalUpload": false,
+      "order": 1,
+      "createdAt": "2026-12-19T19:49:50.434Z"
+    },
+    {
+      "id": "track-royal-mandap-02",
+      "title": "Royal Mandap – Strings & Tabla",
+      "artist": "JAL EVENTS Original",
+      "mood": "Indian Strings & Soft Tabla",
+      "url": "/assets/music/royal-mandap-strings.mp3",
+      "sourceType": "audio",
+      "durationSec": 36,
+      "enabled": true,
+      "isDefault": true,
+      "isLocalUpload": false,
+      "order": 2,
+      "createdAt": "2026-12-19T19:49:50.434Z"
+    },
+    {
+      "id": "track-jaimala-serenity-03",
+      "title": "Jaimala Serenity – Flute & Strings",
+      "artist": "JAL EVENTS Original",
+      "mood": "Romantic Evening Instrumental",
+      "url": "/assets/music/jaimala-serenity-flute.mp3",
+      "sourceType": "audio",
+      "durationSec": 35,
+      "enabled": true,
+      "isDefault": true,
+      "isLocalUpload": false,
+      "order": 3,
+      "createdAt": "2026-12-19T19:49:50.434Z"
+    }
+  ]
+}

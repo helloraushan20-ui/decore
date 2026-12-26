@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", "Noto Sans Devanagari", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #fad8cb;
+    color: #2a0b18;
+  }
+
+  .luminous-canvas {
+    background-color: #fad8cb;
+    background-image:
+      radial-gradient(ellipse 75% 48% at 10% 6%, rgba(255, 240, 198, 0.88), transparent 58%),
+      radial-gradient(ellipse 68% 46% at 90% 14%, rgba(248, 178, 198, 0.72), transparent 56%),
+      radial-gradient(ellipse 65% 50% at 50% 42%, rgba(255, 246, 232, 0.86), transparent 64%),
+      radial-gradient(ellipse 72% 48% at 14% 74%, rgba(249, 190, 162, 0.74), transparent 58%),
+      radial-gradient(ellipse 76% 50% at 88% 88%, rgba(255, 224, 166, 0.78), transparent 58%),
+      linear-gradient(135deg, #fde6d4 0%, #f7c7be 34%, #fce4c4 68%, #f5c3d3 100%);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes fairy-twinkle {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.lighting-backdrop {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  background-color: #240614;
+  background-image:
+    radial-gradient(ellipse 46% 36% at 15% 6%, rgba(255, 224, 138, 0.34), transparent 64%),
+    radial-gradient(ellipse 48% 38% at 85% 10%, rgba(255, 198, 130, 0.30), transparent 62%),
+    radial-gradient(ellipse 60% 42% at 50% 48%, rgba(255, 222, 160, 0.16), transparent 70%),
+    radial-gradient(ellipse 48% 36% at 20% 88%, rgba(255, 180, 198, 0.24), transparent 64%),
+    radial-gradient(ellipse 48% 36% at 82% 92%, rgba(255, 214, 128, 0.26), transparent 62%),
+    linear-gradient(180deg, #320a1d 0%, #240614 45%, #340a1e 100%);
+}
+
+.lighting-fairy-dots {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(255, 238, 178, 0.85) 0 2px, transparent 5px),
+    radial-gradient(circle at 22% 5%, rgba(255, 216, 132, 0.72) 0 1.6px, transparent 4.5px),
+    radial-gradient(circle at 38% 14%, rgba(255, 240, 196, 0.78) 0 2px, transparent 5.5px),
+    radial-gradient(circle at 54% 7%, rgba(255, 224, 144, 0.82) 0 2.2px, transparent 6px),
+    radial-gradient(circle at 71% 13%, rgba(255, 236, 176, 0.74) 0 1.8px, transparent 5px),
+    radial-gradient(circle at 88% 8%, rgba(255, 218, 136, 0.88) 0 2.4px, transparent 6.5px),
+    radial-gradient(circle at 95% 28%, rgba(255, 238, 188, 0.65) 0 1.6px, transparent 4.5px),
+    radial-gradient(circle at 6% 36%, rgba(255, 226, 152, 0.65) 0 1.8px, transparent 5px),
+    radial-gradient(circle at 14% 64%, rgba(255, 228, 158, 0.6) 0 1.8px, transparent 5px),
+    radial-gradient(circle at 92% 68%, rgba(255, 226, 146, 0.68) 0 2px, transparent 5.5px),
+    radial-gradient(circle at 28% 92%, rgba(255, 232, 168, 0.64) 0 2px, transparent 5.5px),
+    radial-gradient(circle at 76% 90%, rgba(255, 220, 138, 0.7) 0 2.2px, transparent 6px);
+  animation: fairy-twinkle 4.8s ease-in-out infinite;
+}
+
+.lighting-card-halo {
+  box-shadow:
+    0 0 0 1px rgba(255, 224, 138, 0.45),
+    0 10px 28px -8px rgba(255, 198, 110, 0.32),
+    0 6px 18px -6px rgba(135, 22, 71, 0.35);
+}
+
+.lighting-card-halo:hover {
+  box-shadow:
+    0 0 0 1px rgba(255, 224, 138, 0.85),
+    0 14px 36px -6px rgba(255, 210, 120, 0.5),
+    0 10px 24px -6px rgba(168, 29, 89, 0.42);
+}
+
+.lightbox-lighting-stage {
+  background-color: #1f0512;
+  background-image:
+    radial-gradient(ellipse 68% 54% at 50% 45%, rgba(255, 224, 138, 0.28), transparent 68%),
+    radial-gradient(ellipse 40% 35% at 15% 15%, rgba(255, 198, 122, 0.22), transparent 65%),
+    radial-gradient(ellipse 40% 35% at 85% 15%, rgba(255, 198, 122, 0.22), transparent 65%);
+}
+
